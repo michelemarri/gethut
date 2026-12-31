@@ -1,0 +1,11 @@
+name: An idea
+description: Something you wish Hut did.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do?
+      description: The situation you are in matters more than the solution. Hut stays small, so not every idea gets in.
+    validations:
+      required: true
