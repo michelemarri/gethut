@@ -4,7 +4,7 @@
 
 Hut is a free Mac app that hides the menu bar icons you rarely need and brings them back with a click, a shortcut or just the pointer.
 
-**[Download Hut 0.9.1](https://gethut.app/download)** · [gethut.app](https://gethut.app/) · [What's new](CHANGELOG.md)
+**[Download Hut 0.9.5](https://gethut.app/download)** · [gethut.app](https://gethut.app/) · [What's new](CHANGELOG.md)
 
 Free. Needs macOS 26 or later and a Mac with Apple silicon.
 

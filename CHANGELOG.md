@@ -1,5 +1,10 @@
 # What's new in Hut
 
+## 0.9.5
+
+- The panel has a wide Settings button, with Quit next to it.
+- The name of the icon under the pointer now shows at the top of its group.
+
 ## 0.9.1
 
 - Hut now works on macOS 26 too. Before, it needed macOS 27.
