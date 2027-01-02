@@ -12,19 +12,19 @@ Free. Needs macOS 26 or later and a Mac with Apple silicon.
 
 ## What it does
 
-- **One click.** Click the hut and the hidden icons come out. After ten seconds they go back in on their own.
-- **Or not even that.** Rest the pointer on the menu bar, or press a shortcut you choose, from any app.
-- **You choose who goes in.** Right-click the hut and drag the icons between the groups. A click moves them too.
-- **And who stays in.** The icons you never look at go in Always hidden. They only come out when you hold <kbd>⌥</kbd> and click.
+- **One click.** The hidden icons come out. Ten seconds later they are back in.
+- **Or not even that.** Rest the pointer on the menu bar, or press a shortcut you choose.
+- **Some never come out.** Unless you hold ⌥ and click.
+- **You choose who goes in.** Just drag the icons.
 
 ## How it behaves
 
-- **It waits for you.** If you are in a menu or a panel you opened from an icon, Hut lets you finish before it hides anything.
+- **It waits for you.** If you are in a menu, Hut lets you finish.
 - **One permission, one file.** No screen recording. No account. No ads.
-- **The roof tells you.** Roof down, they are hidden. Roof up, they are out. Or pick another of its nine icons.
-- **In your language.** Hut follows the language of macOS, or the one you choose in its settings.
-- **Quit, and everyone is back.** Close Hut and every icon it was hiding returns to the menu bar. The ones you had switched off yourself stay off.
-- **Keeps itself up to date.** Hut looks for a new version once a day, tells you, and installs it when you click. You can switch that off.
+- **The roof tells you.** Up, they are out.
+- **In your language.** The one macOS uses, or the one you pick.
+- **Quit, and everyone is back.** Hut returns every icon it was hiding.
+- **Always up to date.** It tells you, you click.
 
 If you are looking for an alternative to Ice, Thaw or Bartender: Hut keeps to one thing. It hides your menu bar icons and shows them when you ask.
 
